@@ -1,5 +1,7 @@
 # Best Performance Power Plan
 
+> A Windows power-plan profile and notes for performance-focused system configuration.
+
 This repository contains a **Windows Power Plan** profile designed to help your system stay in **high-performance mode** more consistently.
 
 The goal is simple:  
