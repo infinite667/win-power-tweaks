@@ -1,4 +1,4 @@
-# Best Performance Power Plan
+<h1 align="center">Best Performance Power Plan</h1>
 
 <div align="center">
 
