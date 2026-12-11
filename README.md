@@ -1,5 +1,26 @@
 # Best Performance Power Plan
 
+<div align="center">
+
+![Format: Power Plan](https://img.shields.io/badge/Format-Power%20Plan-6B7280?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Windows Power Plan](https://img.shields.io/badge/Project-Windows%20Power%20Plan-5B6CFF?style=flat-square)
+
+*A Windows power-plan profile and notes for performance-focused system configuration.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [What this does](#what-this-does)
+- [How to use](#how-to-use)
+- [Recommended](#recommended)
+- [Maintainer](#maintainer)
+
+---
+
 > A Windows power-plan profile and notes for performance-focused system configuration.
 
 This repository contains a **Windows Power Plan** profile designed to help your system stay in **high-performance mode** more consistently.
@@ -10,7 +31,6 @@ The goal is simple:
 **File included:**  
 - `Best Power.pow`
 
----
 
 ## What this does
 
@@ -44,3 +64,7 @@ That’s it.
 ---
 
 Built for users who want **maximum performance with minimal hassle**.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
